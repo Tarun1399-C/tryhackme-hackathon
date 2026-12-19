@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.zip
+*.tsbuildinfo
+backend/data/*.db
+backend/test_briefready_suite.db
+.pytest_cache/
